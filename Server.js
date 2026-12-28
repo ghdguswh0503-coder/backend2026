@@ -15,7 +15,7 @@ app.use(express.json());
 // MYSQL DB정보 설정
 const mysql = require('mysql')
 const connection = mysql.createConnection({
-  host:'localhost',
+  host:'mariadb',
   user:'root',
   password:'',
   // port:'9070'
